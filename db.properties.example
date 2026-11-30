@@ -1,0 +1,13 @@
+# ─────────────────────────────────────────────────────────────
+# Library Management System - local database configuration
+#
+# 1. Copy this file to db.properties (same folder).
+# 2. Replace the placeholder values with your local settings.
+# 3. NEVER commit db.properties; it is ignored by Git.
+#
+# Environment variables DB_URL, DB_USERNAME and DB_PASSWORD
+# take precedence over the values in this file.
+# ─────────────────────────────────────────────────────────────
+db.url=jdbc:sqlserver://localhost:1433;databaseName=LibraryDB;encrypt=false;trustServerCertificate=true
+db.username=your_db_user
+db.password=CHANGE_ME

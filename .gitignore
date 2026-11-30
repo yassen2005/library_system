@@ -1,0 +1,61 @@
+# ─── Compiled output & build artifacts ───
+target/
+build/
+out/
+dist/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+!.mvn/wrapper/maven-wrapper.jar
+
+# ─── NetBeans / IDE metadata ───
+nbproject/private/
+nbproject/build-impl.xml.user
+.nb-gradle/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+*.nbattrs
+
+# ─── Local environment & secrets ───
+.env
+.env.*
+db.properties
+config.properties
+application.properties
+*.local.properties
+*.keystore
+*.jks
+*.p12
+
+# ─── Logs & temporary files ───
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+*~
+
+# ─── OS junk ───
+.DS_Store
+._.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ─── Local database files ───
+*.sqlite
+*.sqlite3
+*.db
+*.mdf
+*.ldf
